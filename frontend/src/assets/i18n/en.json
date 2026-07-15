@@ -1,0 +1,40 @@
+{
+  "app": { "name": "Aqly", "tagline": "My Second Brain" },
+  "nav": { "dashboard": "Dashboard", "ideas": "Ideas", "archive": "Archive", "settings": "Settings" },
+  "auth": {
+    "login": "Log In",
+    "register": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "logout": "Log Out"
+  },
+  "idea": {
+    "title": "Title",
+    "content": "Content",
+    "category": "Category",
+    "tags": "Tags",
+    "mood": "Mood",
+    "importance": "Importance",
+    "favorite": "Favorite",
+    "pin": "Pin",
+    "archive": "Archive",
+    "restore": "Restore"
+  },
+  "dashboard": {
+    "recent": "Recent Ideas",
+    "favorites": "Favorite Ideas",
+    "pinned": "Pinned Ideas",
+    "archivedCount": "Archived",
+    "thisMonth": "Ideas This Month",
+    "total": "Total Ideas"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "search": "Search your second brain...",
+    "loading": "Loading...",
+    "language": "Language",
+    "theme": "Theme"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "app": { "name": "عقلي", "tagline": "دماغك الثاني" },
+  "nav": { "dashboard": "لوحة التحكم", "ideas": "الأفكار", "archive": "الأرشيف", "settings": "الإعدادات" },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "logout": "تسجيل الخروج"
+  },
+  "idea": {
+    "title": "العنوان",
+    "content": "المحتوى",
+    "category": "التصنيف",
+    "tags": "الوسوم",
+    "mood": "المزاج",
+    "importance": "الأهمية",
+    "favorite": "مفضلة",
+    "pin": "تثبيت",
+    "archive": "أرشفة",
+    "restore": "استعادة"
+  },
+  "dashboard": {
+    "recent": "أحدث الأفكار",
+    "favorites": "الأفكار المفضلة",
+    "pinned": "الأفكار المثبتة",
+    "archivedCount": "مؤرشفة",
+    "thisMonth": "أفكار هذا الشهر",
+    "total": "إجمالي الأفكار"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "search": "ابحث في دماغك الثاني...",
+    "loading": "جاري التحميل...",
+    "language": "اللغة",
+    "theme": "المظهر"
+  }
+}

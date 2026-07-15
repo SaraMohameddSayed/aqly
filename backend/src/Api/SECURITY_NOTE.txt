@@ -1,0 +1,1 @@
+// Secrets above are placeholders. Production values MUST come from environment variables / a secret manager (e.g. Azure Key Vault, dotnet user-secrets) — never committed.
